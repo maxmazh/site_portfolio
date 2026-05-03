@@ -1,0 +1,432 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'IBM Plex Mono', 'Manrope', Courier, monospace;
+    width: 100%;
+    background: #000;
+}
+
+.body_fixed {
+    overflow: hidden;
+}
+
+h1,
+h3,
+h4 {
+    color: #1BFF07;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+h1 {
+    position: absolute;
+    display: inline;
+    width: 800px;
+    bottom: 94px;
+    font-size: 70px;
+    line-height: 70px;
+    letter-spacing: -2.4px;
+    z-index: 1;
+}
+
+h2 {
+    font-size: 55px;
+    letter-spacing: -1.65px;
+}
+
+h3 {
+    width: 45%;
+    /* margin-bottom: 15px; */
+    font-size: 55px;
+    letter-spacing: -1.65px;
+}
+
+h4 {
+    margin-bottom: 15px;
+    /* width: 70%; */
+    font-size: 35px;
+    letter-spacing: -1.05px;
+}
+
+p, 
+h2,
+.project_title,
+.contacts_input {
+    color: #FFF;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.66px;
+}
+
+.container {
+    margin: 0 auto;
+    padding-left: 125px;
+    padding-right: 125px;
+    width: 100%;
+    max-width: 1400px;
+}
+
+.nav_wrapper {
+    position: relative;
+    background-image: url('../resources/my_photo2.jpg');
+    background-size: cover;
+    background-position: 100% 50%;
+    width: 100%;
+    height: 765px;
+}
+
+.nav_wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;      /* Можно задать конкретную ширину */
+    height: 100%;      /* Затемняем только верхнюю половину */
+    background: linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0));
+    pointer-events: none; /* Чтобы не мешать кликам по картинке */
+}
+
+.nav_menu {
+    padding-top: 27px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo_link {
+    padding: 0px 20px;
+    display: inline-block;
+    z-index: 1;
+    color: #1BFF07;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: -4.666px;
+    text-decoration: none;
+    border-radius: 100px;
+    background-color: white;
+}
+
+.nav_btn {
+    display: flex;
+    column-gap: 30px;
+}
+
+.nav_link {
+    z-index: 1;
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.54px;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.30);
+}
+
+.nav_link:hover {
+    color: #1BFF07;
+}
+
+.nav_text {
+    position: absolute;
+    bottom: 328px;
+    width: 40%;
+    color: #FFF;
+    font-size: 20px;
+    z-index: 1;
+}
+
+.burger_btn {
+    display: none;
+}
+
+.burger {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    z-index: 5;
+    justify-content: end;
+    background-color: rgba(0, 0, 0, 0.9);
+    visibility: hidden;
+}
+
+.burger_open {
+    visibility: visible;
+}
+
+.projects {
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+.project_list {
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.project_wrapper_img {
+    position: relative;
+    display: block;
+    width: 100%;
+}
+
+.project_wrapper_img::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.00) 0%, rgba(0, 0, 0, 0.90) 100%);
+    pointer-events: none; /* Чтобы градиент не мешал кликам */
+}
+
+.project_img {
+    width: 100%;
+}
+
+.project_block {
+    position: relative;
+}
+
+.project_title {
+    position: absolute;
+    left: 50px;
+    bottom: 94px;
+    font-size: 35px;
+    letter-spacing: -1.05px;
+}
+
+.project_text {
+    position: absolute;
+    left: 50px;
+    bottom: 50px;
+    font-size: 30px;
+}
+
+.project_label {
+    position: absolute;
+    top: 40px;
+    left: 45px;
+    padding: 10px 20px;
+    font-family: Manrope;
+    color: #000;
+    font-size: 20px;
+    border-radius: 100px;
+    background-color: #1BFF07;
+}
+
+.all_project_btn {
+    display: inline-block;
+    padding: 56px 20px;
+    width: 50%;
+    background-color: #1BFF07;
+    color: #000;
+    text-align: center;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: -0.9px;
+    border-radius: 10px;
+    border: 1px solid #1BFF07;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.all_project_btn:hover {
+    background-color: #000;
+    color: #1BFF07;
+    border: 1px solid #1BFF07;
+}
+
+.my_competencies {
+    padding-bottom: 150px;
+}
+
+.competencies_list {
+    padding-top: 48px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 60px;
+}
+
+.competencies_block {
+    width: calc(50% - 10px);
+}
+
+.competencies_img {
+    margin-bottom: 12px;
+    display: block;
+    width: 45px;
+    height: 44px;
+}
+
+.competencies_text {
+    /* width: 70%; */
+    font-size: 22px;
+}
+
+.tasks {
+    padding-bottom: 150px;
+}
+
+.tasks_list {
+    padding-top: 74px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 60px;
+}
+
+.task_img {
+    width: 100%;
+}
+
+.task_wrapper_text {
+    padding: 40px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    /* width: 100%; */
+    border-radius: 30px;
+    background-color: #191C19;
+}
+
+.task_text {
+    width: 50%;
+    font-size: 22px;
+}
+
+.contacts {
+    width: 100%;
+    height: 717px;
+    border-radius: 30px;
+    background-color: #191C19;
+}
+
+.contacts_wrapper {
+    display: flex;
+    flex-direction: row;
+    /* width: 50%; */
+    justify-content: space-between;
+}
+
+.contacts_connection {
+    margin-top: 100px;
+    margin-left: 125px;
+    width: 50%;
+}
+
+.contacts_connection_text {
+    margin-bottom: 60px;
+    font-size: 60px;
+    line-height: 60px;
+    letter-spacing: -1.8px;
+}
+
+.contacts_input {
+    margin-bottom: 26px;
+    padding-left: 40px;
+    display: block;
+    width: 80%;
+    border-radius: 1000px;
+    border: none;
+    background-color: #3B3D3B;
+    /* text-align: center; */
+    font-size: 22px;
+    line-height: 60px;
+}
+
+.contacts_input:last-of-type {
+    margin-bottom: 60px;
+}
+
+.contacts_input:focus {
+    outline: none;
+}
+
+.contacts_input_btn {
+    padding: 19px 0px 22px 0px;
+    width: 70%;
+    color: #000;
+    text-align: center;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.66px;
+    border-radius: 10px;
+    border: none;
+    background-color: #1BFF07;
+    cursor: pointer;
+}
+
+.contacts_input_btn:hover {
+    background-color: #000;
+    color: #1BFF07;
+    border: 1px solid #1BFF07;
+}
+
+.contacts_img {
+    width: 50%;
+    height: 717px;
+    background-image: url('../resources/programmer2.png');
+    background-size: cover;
+    background-position: 85% 50%;
+}
+
+.footer {
+    margin-top: 150px;
+    padding: 76px 0px 90px 0px;
+    background-color: #FFF;
+    border-radius: 30px;
+}
+
+.footer_high {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_contact {
+    display: flex;
+    column-gap: 24px;
+}
+
+.footer_text,
+.footer_law,
+.number_phone,
+.telegram,
+.email {
+    font-family: Manrope;
+    color: #000;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.number_phone:hover,
+.telegram:hover,
+.email:hover {
+    color: #1BFF07;
+}
+
+.footer_low {
+    display: flex;
+    justify-content: space-between;    
+}
+
+.footer_law {
+    margin-top: 66px;
+    font-family: Manrope;
+    font-size: 20px;
+    opacity: 0.5;
+}

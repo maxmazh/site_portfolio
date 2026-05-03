@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaxMazh</title>
+    <link rel="icon" href="resources/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Manrope&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    
+    <link rel="stylesheet" href="styles/media1149.css">
+    <link rel="stylesheet" href="styles/media649.css">
+</head>
+<body>
+    <header>
+        <div class="nav_wrapper">
+            <div class="container">
+                <nav class="nav_menu">
+                    <a class="logo_link" href="">MaxMazh</a>
+                    <div class="nav_btn">
+                        <a class="nav_link" href="#projects">портфолио</a>
+                        <a class="nav_link" href="#competencies">компетенции</a>
+                        <a class="nav_link" href="#tasks">услуги</a>
+                        <a class="nav_link" href="#contacts">контакты</a>
+                    </div>
+                    <div class="burger_btn js-burger-btn"></div>
+                </nav>
+                <p class="nav_text">Разрабатываю имиджевые сайты для малого и среднего бизнеса, которые повышают престиж компании и позволяют выделиться на фоне конкурентов</p>
+                <h1>Привет, я Максим — фронтенд разарботчик и дизайнер сайтов</h1>
+            </div>
+        </div>
+
+        <div class="burger js-burger">
+            <div class="burger_content">
+                <div class="burger_logo"><a class="logo_link" href="">MaxMazh</a></div>
+                <div class="burger_link">
+                    <a class="nav_link" href="#projects">портфолио</a>
+                    <a class="nav_link" href="#competencies">компетенции</a>
+                    <a class="nav_link" href="#tasks">услуги</a>
+                    <a class="nav_link" href="#contacts">контакты</a>
+                </div>
+                <div class="burger_contacts js-burger__content">
+                    <p class="burger_contacts_text">для связи:</p>
+                    <p><a class="number_phone burger_contacts_phone" href="tel:+795080216">phone</a></p>
+                    <p><a class="telegram burger_contacts_telegram" target="_blank" href="http://t.me/MaxMazh">telegram</a></p>
+                    <p><a class="email burger_contacts_email" href="mailto:maxmazh@yandex.ru">mail</a></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="projects" class="projects">
+                <h2>Самые свежие проекты</h2>
+                <ul class="project_list">
+                    <li class="project_block">
+                        <div class="project_wrapper_img">
+                            <img class="project_img" src="resources/metrika.png" alt="Сайт Метрика">
+                        </div>
+                        <p class="project_title">Метрика</p>
+                        <p class="project_text">дизайн, верстка, настройка</p>
+                        <p class="project_label">дизайн интерьера</p>
+                    </li>
+                    <li class="project_block">
+                        <div class="project_wrapper_img">
+                            <img class="project_img" src="resources/product.png" alt="Презентация наушников">
+                        </div>
+                        <p class="project_title">Nothing</p>
+                        <p class="project_text">верстка, настройка</p>
+                        <p class="project_label">презентация продукта</p>
+                    </li>
+                    <li class="project_block">
+                        <div class="project_wrapper_img">
+                            <img class="project_img" src="resources/Fesiyen.png" alt="Фьюжн">
+                        </div>
+                        <p class="project_title">Fesiyen</p>
+                        <p class="project_text">разработка интерфейса</p>
+                        <p class="project_label">заказ одежды</p>
+                    </li>
+                </ul>
+                <a class="all_project_btn" href="#projects">Смотреть все проекты</a>
+            </section>
+
+            <section id="competencies" class="my_competencies">
+                <h2>Мои компетенции</h2>
+                <ul class="competencies_list">
+                    <li class="competencies_block">
+                        <img class="competencies_img" src="resources/ic_html.png" alt="значок html">
+                        <h4>HTML и CSS</h4>
+                        <p class="competencies_text">это основа фронтенд разработки. Умение создавать и правильно структурировать HTML-документы, а также применять стили к этим документам на CSS, является обязательным навыком для каждого фронтенд разработчика.</p>
+                    </li>
+                    <li class="competencies_block">
+                        <img class="competencies_img" src="resources/ic_JS.png" alt="значок JavaScript">
+                        <h4>JavaScript</h4>
+                        <p class="competencies_text">это язык программирования, который используется для создания динамического и интерактивного пользовательского интерфейса. Хороший фронтенд разработчик должен быть знаком с основами JavaScript, включая работу с DOM-деревом, асинхронными запросами и манипуляцией данными на стороне клиента.</p>
+                    </li>
+                    <li class="competencies_block">
+                        <img class="competencies_img" src="resources/ic_phone.png" alt="значок Телефон">
+                        <h4>Работа с библиотеками и фреймворками</h4>
+                        <p class="competencies_text">фронтенд разработчики должны быть знакомы с различными библиотеками и фреймворками, такими как React, Angular, Vue и другими. Умение использовать готовые решения, адаптировать их под нужды проекта и расширять их функциональность, является очень важным навыком.</p>
+                    </li>
+                    <li class="competencies_block">
+                        <img class="competencies_img" src="resources/ic_atom.png" alt="значок Атом">
+                        <h4>Разработка для мобильных устройств и адаптивная верстка</h4>
+                        <p class="competencies_text">фронтенд разработчики должны быть знакомы с различными библиотеками и фреймворками, такими как React, Angular, Vue и другими. Умение использовать готовые решения, адаптировать их под нужды проекта и расширять их функциональность, является очень важным навыком.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="tasks" class="tasks">
+                <h2>Помогаю реализовать<br>широкий спектр задач</h2>
+                <ul class="tasks_list">
+                    <li class="task_block">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="/resources/development_site_mobile.png">
+                            <img class="task_img" src="resources/development_site.png" alt="Разработка сайта">
+                        </picture>
+                        <div class="task_wrapper_text">
+                            <h3>Разработка сайта под ключ</h3>
+                            <p class="task_text">Это создание дизайн веб-сайтов, созданный для удобства пользователя и решения бизнес-задач.<br>Сайты должны быть понятными и удобными, ведь чем понятнее сайт, тем быстрее пользователь совершит целевое действие</p>
+                        </div>
+                    </li>
+                    <li class="task_block">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="/resources/layout_mobile.png">
+                            <img class="task_img" src="resources/layout.png" alt="Верстка сайтов">
+                        </picture>
+                        <div class="task_wrapper_text">
+                            <h3>Верстка сайтов</h3>
+                            <p class="task_text">Это процесс создания HTML-документов и применения к ним стилей на CSS. Фронтенд разработчик может помочь создать привлекательный и удобный интерфейс для вашего сайта</p>
+                        </div>
+                    </li>
+                    <li class="task_block">
+                        <picture>
+                            <source media="(max-width: 649px)" srcset="/resources/mobile_interface_mobile.png">
+                            <img class="task_img" src="resources/mobile_interface.png" alt="Мобильный интерфейс">
+                        </picture>
+                        <div class="task_wrapper_text">
+                            <h3>Разработка мобильного интерфейса</h3>
+                            <p class="task_text">Это процесс создания интерактивных элементов на странице с помощью JavaScript. Фронтенд разработчик может помочь создать динамический и удобный пользовательский интерфейс для вашего сайта или приложения.</p>
+                        </div>
+                    </li>
+            </section>
+        </div>
+
+        <section id="contacts" class="contacts">
+            <div class="contacts_wrapper">
+                <div class="contacts_connection">
+                    <p class="contacts_connection_text">Для связи со мной заполните форму</p>
+                    <input class="contacts_input" id="name" type="text" name="name" autocomplete="name" placeholder="Имя Фамилия">
+                    <input class="contacts_input" id="email" type="email" name="email" autocomplete="email" placeholder="Электронная почта">
+                    <button class="contacts_input_btn">Отправить</button>
+                </div>
+                <div class="contacts_img"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_high">
+                <p class="footer_text">Портфолио Максима Мажухина</p>
+                <div class="footer_contact">
+                    <p><a class="number_phone" href="tel:+795080216">phone</a></p>
+                    <p><a class="telegram" target="_blank" href="http://t.me/MaxMazh">telegram</a></p>
+                    <p><a class="email" href="mailto:maxmazh@yandex.ru">mail</a></p>
+                </div>
+            </div>
+            <div class="footer_low">
+                <p class="footer_law">Все права защищены. 2026</p>
+                <p class="footer_law">политика обработки данных</p>
+            </div>
+        </div>
+    </footer>
+    <script src="burger.js"></script>
+</body>
+</html>
